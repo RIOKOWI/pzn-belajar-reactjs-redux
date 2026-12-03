@@ -80,7 +80,7 @@ contoh di file :
 - Maka kita harus menggunakan Action, yang akan kita bahas di materi selanjutnya
 
 contoh di file :
-- []()
+- [src\counterSlice.js](src\counterSlice.js)
 
 ---
 
