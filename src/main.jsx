@@ -7,10 +7,12 @@ import { BrowserRouter, Route, Routes } from 'react-router'
 import { configureStore } from '@reduxjs/toolkit'
 import { counterSlice } from './counterSlice.js'
 import Counter from './Counter.jsx'
+import { todoListSlice } from './todo/todoListStlice.js'
 
 const store = configureStore({
   reducer: {
-    counter: counterSlice.reducer // key: namaObject.reducerDalamObject, cara meregistrasikan reducer
+    counter: counterSlice.reducer, // key: namaObject.reducerDalamObject, cara meregistrasikan reducer
+    todoList: todoListSlice.reducer // panggil/integrasikan reducer todoList
   }
 });
 
