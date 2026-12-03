@@ -24,8 +24,15 @@
 # Setup
 
 ```
-npm install @reduxjs/toolkit
 npm install react-router
+npm install @reduxjs/toolkit
+npm install react-redux
 ```
+- Saat ingin menggunakan Redux, kita harus membuat Provider terlebih dahulu
+- Caranya aplikasi yang kita buat, bisa kita bungkus dalam komponen Provider milik Redux
+- Selanjutnya ada parameter yang wajib kita buat, yaitu store, tapi itu akan kita bahas di materi selanjutnya
+
+contoh di file :
+- [src\main.jsx](src\main.jsx)
 
 ---
