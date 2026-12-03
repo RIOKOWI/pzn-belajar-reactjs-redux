@@ -21,6 +21,9 @@ createRoot(document.getElementById('root')).render(
         <Routes>
           <Route path="/" element={<Counter/>}/>
         </Routes>
+        {/* bukti bahwa global state bisa di akses di mana saja dan sinkron */}
+        <Counter>
+        </Counter>
       </BrowserRouter>
     </Provider>
   </StrictMode>,

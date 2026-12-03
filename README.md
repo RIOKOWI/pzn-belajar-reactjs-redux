@@ -125,3 +125,14 @@ contoh di file :
 - [src\Counter.jsx](src\Counter.jsx)
 
 ---
+
+# Global State
+## Global State
+- State yang kita simpan di Store, itu bisa diakses secara global dari komponen manapun
+- Untuk membuktikan bahwa State di Store itu Global
+- Kita akan coba menampilkan beberapa Counter
+
+contoh di file :
+- [src\main.jsx](src\main.jsx)
+
+---
