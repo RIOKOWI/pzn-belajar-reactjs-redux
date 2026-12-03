@@ -1,6 +1,8 @@
 import { removeListener } from "@reduxjs/toolkit";
 import { createSlice } from "@reduxjs/toolkit";
 
+let id = 0;
+
 export const todoListSlice = createSlice({
     name: 'todoList',
     initialState: [], // array untuk memasukan banyak data ke state
