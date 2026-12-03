@@ -17,7 +17,10 @@ export default function Counter(){
         <div>
             <h1>Counter : {counter}</h1> {/* ambil data state counter */}
             <button onClick={handleIncrement}>+</button> {/* pakai action increment yang di bungkus func */}
+            <button onClick={() => dispatch(increment(2))}>+2</button> {/* pakai arrow function action parameter kirim payload 2 */}
+            <br/>
             <button onClick={handleDecrement}>-</button> {/* pakai action decrememt yang di bungkus func */}
+            <button onClick={() => dispatch(decrement(2))}>-2</button> {/* pakai arrow function action parameter kirim payload 2 */}
         </div>
     )
 
