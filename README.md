@@ -86,8 +86,42 @@ contoh di file :
 
 ---
 
+# Action
+## Action
+- Action di Redux sebenarnya adalah Reducer, namun cara membuatnya lebih mudah
+- Kita bisa membuat Action dengan cara membuat semua function Reducer di Slice
+- Secara otomatis nanti kita bisa menggunakan nama function Reducer sebagai Action di Redux
+
+## Immer Library
+- Seperti yang kita tahu, bahwa React menyarankan bahwa kita harus membuat data Immutable di State
+- Di materi React Dasar kita sudah belajar tentang Immer Library untuk mempermudah
+- Saat kita menggunakan Redux, secara otomatis Redux menggunakan Immer Library ketika menggunakan Reducer
+- Dengan begitu, kita tidak perlu lagi melakukan copy data lagi secara manual, karena hal itu sudah dilakukan otomatis oleh Immer Library
+
+## Tugas
+- Kita akan coba tambahkan beberapa Reducer di counterSlice
+- increment(state) untuk melakukan increment
+- decrement(state) untuk melakukan decrement
+
+## Memanggil Action
+- Setelah kita membuat Action menggunakan Reducer, selanjutnya kita bisa memanggil Action tersebut menggunakan dispatch, sama seperti Reducer biasanya
+- Untuk membuat Dispatch, kita bisa menggunakan useDispatch() function
+- https://react-redux.js.org/api/hooks#usedispatch
+- Selanjutnya kita bisa gunakan Action yang sebelumnya sudah kita buat untuk menentukan Reducer mana yang akan kita panggil
 
 
+## Action Parameter
+- Pada beberapa kasus, mungkin kita ingin mengirimkan parameter di Action
+- Semua parameter yang kita kirim di Action, secara otomatis dia akan disimpan di attribute payload di parameter ke 2 di Reducer
+- Misal ketika kita kirim dispatch(increment(2)), maka di reducer akan menerima (state, action), dimana action akan berisi type : “counter/increment”, dan action : 2
+- Kita bisa menggunakan tipe data apapun pada payload, dari tipe data sederhana seperti number, string, atau tipe data kompleks seperti array, object dan lain-lain
 
+## Tugas
+- Sekarang kita akan coba tambahkan parameter di Action sehingga bisa increment / decrement dengan value yang dikirim
 
+contoh di file :
+- [src\counterSlice.js](src\counterSlice.js)
+- [src\main.jsx](src\main.jsx)
+- [src\Counter.jsx](src\Counter.jsx)
 
+---
