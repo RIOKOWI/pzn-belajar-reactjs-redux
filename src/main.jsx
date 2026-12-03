@@ -5,9 +5,12 @@ import App from './App.jsx'
 import { Provider } from 'react-redux'
 import { BrowserRouter, Route, Routes } from 'react-router'
 import { configureStore } from '@reduxjs/toolkit'
+import { counterSlice } from './counterSlice.js'
 
 const store = configureStore({
-  reducer: {}
+  reducer: {
+    counter: counterSlice.reducer // key: namaObject.reducerDalamObject, cara meregistrasikan reducer
+  }
 });
 
 createRoot(document.getElementById('root')).render(
