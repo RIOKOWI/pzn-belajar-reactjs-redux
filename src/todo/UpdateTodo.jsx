@@ -5,7 +5,7 @@ import { useState } from "react";
 
 export default function UpdateTodo(){
     const param = useParams();
-    const todo = useSelector((state) => getTodo(state, Number(todo.id))) // ambil selector getTodo beserta isinya lalu id nya di convert ke number
+    const todo = useSelector((state) => getTodo(state, Number(param.id))) // ambil selector getTodo beserta isinya lalu id param nya di convert ke number
 
     const [name, setName] = useState(todo.name); // default state nya adalah value dari name
     const dispatch = useDispatch(); // untuk mengggunakan action dari reducer

@@ -21,11 +21,14 @@ createRoot(document.getElementById('root')).render(
     <Provider store={store}> {/* wajib di bungkus provider untuk implement redux, store adalah tempat penyimpanan data state */}
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Counter/>}/>
+          <Route path="/counter" element={
+            <>
+            {/* bukti bahwa global state bisa di akses di mana saja dan sinkron */}
+            <Counter>
+            </Counter>
+            </>
+          }/>
         </Routes>
-        {/* bukti bahwa global state bisa di akses di mana saja dan sinkron */}
-        <Counter>
-        </Counter>
       </BrowserRouter>
     </Provider>
   </StrictMode>,
