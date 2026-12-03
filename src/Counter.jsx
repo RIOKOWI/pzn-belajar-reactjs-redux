@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from "react-redux";
-import { decrement, increment } from "./counterSlice";
+import { decrement, getDoubleCounter, increment } from "./counterSlice";
 
 export default function Counter(){
     const counter = useSelector(state => state.counter); // membuat object useSelector = useSelector(kumpulanSemuaState => ambilState.counterSaja)
@@ -13,9 +13,12 @@ export default function Counter(){
         dispatch(decrement()) // increment() sebagai action dari counterSlice.js
     }
 
+    const doubleCounter = useSelector(getDoubleCounter); // buat object dengan manggil selctor double counter
+
     return (
         <div>
             <h1>Counter : {counter}</h1> {/* ambil data state counter */}
+            <h1>Double Counter : {doubleCounter}</h1> {/* data yang tampil adalah state di kali 2 */}
             <button onClick={handleIncrement}>+</button> {/* pakai action increment yang di bungkus func */}
             <button onClick={() => dispatch(increment(2))}>+2</button> {/* pakai arrow function action parameter kirim payload 2 */}
             <br/>

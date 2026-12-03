@@ -28,8 +28,14 @@ export const counterSlice = createSlice({ // membuat object create slice
                     return state - 1 // mengurangi 1 nilai ketika ke trigger
                 }
             },
+    },
+    selectors: { // ketika ada perubahan data di state
+        getDoubleCounter: (state) => {
+            return state * 2 // trigger selector yang mereturn state di kali 2
+        }
     }
 })
 
 
 export const {increment, decrement} = counterSlice.actions; // export func reducer pake action
+export const {getDoubleCounter} = counterSlice.selectors; // export selector

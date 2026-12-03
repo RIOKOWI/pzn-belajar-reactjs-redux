@@ -136,3 +136,24 @@ contoh di file :
 - [src\main.jsx](src\main.jsx)
 
 ---
+
+# Selector
+## Selector
+- Sebelumnya, kita sudah tahu untuk mendapatkan data State, kita bisa menggunakan Selector
+- Kadang-kadang, kita ingin membuat Action yang digunakan untuk mendapatkan data di State, namun sayangnya bukan seperti itu cara Reducer
+- Reducer bukan digunakan untuk mendapatkan data di State
+- Untuk mendapatkan data yang lebih detail misalnya, kita bisa membuat Selector secara manual
+- Cara membuatnya sama seperti ketika menggunakan Actions
+
+## Tugas
+- Misal, kita akan coba tambahkan selector untuk getDoubleCounter()
+- Isi selector ini adalah mengambil data counter, namun dikalikan 2
+
+## Selector dengan Parameter
+- Selector mirip seperti Action, kita bisa tambahkan parameter
+- Misal kita akan tambahkan selector baru dengan menambah parameter kali nya yang bisa dikirim oleh pengguna
+
+contoh di file :
+- []()
+
+
