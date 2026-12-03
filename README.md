@@ -36,3 +36,14 @@ contoh di file :
 - [src\main.jsx](src\main.jsx)
 
 ---
+
+# Store
+## Store
+- Store merupakan tempat dimana data State disimpan
+- Saat menggunakan Redux, kita perlu membuat Store terlebih dahulu
+- Nanti data State yang kita buat, akan kita masukkan kedalam Store tersebut
+- Untuk membuat Store, kita bisa menggunakan function configureStore()
+- [https://redux-toolkit.js.org/api/configureStore](https://redux-toolkit.js.org/api/configureStore)
+
+contoh di file :
+- []()
