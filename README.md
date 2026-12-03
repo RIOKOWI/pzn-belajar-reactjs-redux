@@ -154,6 +154,7 @@ contoh di file :
 - Misal kita akan tambahkan selector baru dengan menambah parameter kali nya yang bisa dikirim oleh pengguna
 
 contoh di file :
-- []()
+- [src\counterSlice.js](src\counterSlice.js)
+- [src\Counter.jsx](src\Counter.jsx)
 
 
