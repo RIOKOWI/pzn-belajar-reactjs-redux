@@ -200,6 +200,7 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [src\counterSlice.js](src\counterSlice.js)
+- [src\todo\todoListStlice.js](src\todo\todoListStlice.js)
 
 
