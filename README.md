@@ -81,6 +81,8 @@ contoh di file :
 
 contoh di file :
 - [src\counterSlice.js](src\counterSlice.js)
+- [src\main.jsx](src\main.jsx)
+- [src\Counter.jsx](src\Counter.jsx)
 
 ---
 
