@@ -157,4 +157,49 @@ contoh di file :
 - [src\counterSlice.js](src\counterSlice.js)
 - [src\Counter.jsx](src\Counter.jsx)
 
+---
+
+# Tugas
+## Tugas
+- Sekarang kita akan membuat TodoList Management yang memiliki multi halaman
+- Kita akan manage halaman menggunakan React Router
+- Kita akan manage data TodoList nya menggunakan Redux
+
+## Buat State untuk TodoList di Store
+- Hal pertama yang akan kita buat adalah, State untuk todolist di Store
+- TodoList ini adalah Array yang berisikan Object Todo
+- Object Todo akan berisi dua attribute, id dan name
+- Kita akan buat dalam file src/todoListSlice.js
+
+## Buat Action untuk TodoList di Store
+- Selanjutnya, kita akan tambahkan Action ke useTodoList
+- Kita akan tambahkan beberapa Action ke useTodoList: 
+- Action addTodo({name}) untuk menambah todo
+- Action removeTodo({id}) untuk menghapus todo
+- Action updateTodo({id, name}) untuk mengupdate todo
+
+## Buat Selector untuk TodoList di Store
+- Selanjutnya, kita akan tambahkan Selector ke useTodoList
+- Selector getTodo(id) untuk mendapatkan todo
+
+## Buat Komponen AddTodo
+- Kita akan buat komponen untuk AddTodo
+- Komponen ini digunakan untuk menambah data todo ke useTodoList
+
+## Buat Komponen UpdateTodo
+- Kita akan membuat komponen ListTodo
+- Komponen ini digunakan untuk menampilkan daftar todo, link menuju add todo, action untuk edit todo dan hapus todo
+
+## Buat Komponen ListTodo
+- Kita akan membuat komponen ListTodo
+- Komponen ini digunakan untuk menampilkan daftar todo, link menuju add todo, action untuk edit todo dan hapus todo
+
+## Tambahkan Routing
+- Terakhir, kita tambahkan routing untuk aplikasi TodoList yang sudah kita buat
+
+
+
+contoh di file :
+- []()
+
 
