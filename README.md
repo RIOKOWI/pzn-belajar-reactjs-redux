@@ -46,4 +46,46 @@ contoh di file :
 - [https://redux-toolkit.js.org/api/configureStore](https://redux-toolkit.js.org/api/configureStore)
 
 contoh di file :
+- [src\main.jsx](src\main.jsx)
+
+---
+
+# State
+## State
+- Setelah kita membuat Store, kita bisa mulai membuat State di Store
+- Namun integrasi antara Store dan State itu dilakukan via Reducer
+- Redux menggunakan konsep Slice yang merupakan kombinasi dari State dan Reducer
+- Untuk membuat Slice, kita bisa menggunakan function createSlice()
+- [https://redux-toolkit.js.org/api/createSlice](https://redux-toolkit.js.org/api/createSlice)
+- Saat kita membuat State, kita perlu tentukan initial value (nilai awal nya)
+
+## Tugas
+- Misal kita akan membuat Slice yang digunakan untuk melakukan Counter
+- Kita akan buat dengan nama counterSlice.js
+
+## Meregistrasikan Reducer
+- Setelah kita membuat State menggunakan Slice, kita perlu registrasikan Reducer dari Slice tersebut
+- Saat ini mungkin kita belum membuat Reducer, nanti kita akan bahas Reducer di materi Action
+
+## Menggunakan State
+- Untuk menggunakan State yang ada di Store, kita bisa menggunakan function useSelector()
+- [https://react-redux.js.org/api/hooks#useselector](https://react-redux.js.org/api/hooks#useselector)
+- Kita bisa tentukan State mana yang akan kita gunakan dengan menyebutkan nama state nya yang sama dengan nama di Slice
+
+## Immutable State
+- Saat kita menggunakan State Management di React, kita diberi function untuk mengubah State nya
+- Sedangkan di Redux, hal itu tidak ada
+- Kita tidak diberi function untuk mengubah nilai di State
+- Lantas bagaimana jika kita ingin mengubah data di State?
+- Maka kita harus menggunakan Action, yang akan kita bahas di materi selanjutnya
+
+contoh di file :
 - []()
+
+---
+
+
+
+
+
+
