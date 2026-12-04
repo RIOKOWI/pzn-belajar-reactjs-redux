@@ -1,5 +1,6 @@
 import { useDispatch, useSelector } from "react-redux";
 import { removeTodo } from "./todoListStlice";
+import { Link } from "react-router";
 
 export default function ListTodo(){
     const todos = useSelector((state) => state.todoList); // ambil semua data di dalam slice todoList(name dari slice)
